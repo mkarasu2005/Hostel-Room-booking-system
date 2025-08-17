@@ -1,0 +1,29 @@
+<!doctype html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin</title>
+<link rel="stylesheet" href="styles.css"/>
+<script defer src="utils.js"></script>
+<script defer src="admin.js"></script>
+</head><body>
+<div class="container">
+  <div class="nav">
+    <a class="btn secondary" href="index.html">← Home</a>
+    <div class="brand">Admin — Pending Applications</div>
+  </div>
+
+  <div class="card">
+    <div id="msg" class="badge">Enter admin key and load pending applications</div>
+    <div class="grid" style="grid-template-columns:2fr 1fr 1fr;align-items:end;margin-top:12px">
+      <div><label>Admin Key</label><input class="input" id="key" placeholder="Admin key"/></div>
+      <div><button class="btn" id="loadBtn">Load Pending</button></div>
+      <div><button class="btn secondary" id="allocateBtn" disabled>Auto‑Allocate (selected)</button></div>
+    </div>
+    <div style="overflow:auto;margin-top:16px">
+      <table class="table" id="tbl">
+        <thead><tr><th></th><th>ID</th><th>Name</th><th>Email</th><th>Preferred Block</th><th>Applied</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</body></html>

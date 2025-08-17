@@ -1,0 +1,28 @@
+<!doctype html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>My Status</title>
+<link rel="stylesheet" href="styles.css"/>
+<script defer src="utils.js"></script>
+<script defer src="status.js"></script>
+</head><body>
+<div class="container">
+  <div class="nav">
+    <a class="btn secondary" href="index.html">← Home</a>
+    <div class="brand">My Application Status</div>
+  </div>
+
+  <div class="card">
+    <div id="msg" class="badge">Enter your email to view applications</div>
+    <div class="grid" style="grid-template-columns:2fr 1fr;align-items:end;margin-top:12px">
+      <div><label>Email</label><input class="input" id="email" placeholder="you@college.edu"/></div>
+      <div><button class="btn" id="searchBtn">Search</button></div>
+    </div>
+    <div style="overflow:auto;margin-top:16px">
+      <table class="table" id="tbl">
+        <thead><tr><th>ID</th><th>Status</th><th>Applied</th><th>Bed</th><th>Room</th><th>Block</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</body></html>

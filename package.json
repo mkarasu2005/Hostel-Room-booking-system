@@ -1,0 +1,18 @@
+{
+  "name": "hostel-allocation-demo",
+  "version": "1.0.0",
+  "description": "Hostel Room Allocation System - HTML/CSS/JS + Node backend (demo-ready)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mssql": "^10.0.1",
+    "body-parser": "^1.20.2"
+  }
+}
